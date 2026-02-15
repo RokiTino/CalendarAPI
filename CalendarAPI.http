@@ -1,0 +1,3 @@
+@CalendarAPI_HostAddress = http://localhost:5233
+
+# Add your endpoints here
